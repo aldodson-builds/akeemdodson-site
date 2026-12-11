@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akeem Dodson — More Than A Cricketer</title>
+<meta name="description" content="High-performance mentorship for American cricketers. Former USA national team wicketkeeper-batter Akeem Dodson teaches the business, politics and pressure of the professional game.">
+<meta property="og:title" content="Akeem Dodson — More Than A Cricketer">
+<meta property="og:description" content="I played the game. Now I teach the business.">
+<meta property="og:image" content="https://akeemdodson.com/images/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Akeem Dodson in his Los Angeles Lashings kit">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="images/logo-badge-sm.png">
+<link rel="apple-touch-icon" href="images/logo-badge-sm.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b0c0e; --ink-2:#121418; --ink-3:#1b1e24; --line:#2a2e36;
+  --cream:#f3eee4; --mute:#9aa0aa; --red:#ff3d2e; --red-2:#c8261a; --gold:#e8c27a;
+  --r:18px; --max:1240px;
+  --display:"Archivo",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:var(--display);font-stretch:100%;line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::selection{background:var(--red);color:var(--ink)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.mono{font-family:var(--mono);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{color:var(--red);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+h1,h2,h3{font-weight:900;font-stretch:72%;line-height:.92;text-transform:uppercase;letter-spacing:-.01em}
+h2{font-size:clamp(2.6rem,7vw,5.6rem);margin:14px 0 22px}
+.lede{color:var(--mute);max-width:56ch;font-size:1.1rem}
+section{position:relative;padding:120px 0}
+
+/* grain + cursor glow */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:0;
+  background:radial-gradient(circle,rgba(255,61,46,.16),transparent 65%);transform:translate(-50%,-50%);transition:opacity .3s;left:-999px;top:-999px}
+
+/* nav */
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(var(--max),calc(100% - 28px));
+  display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 20px;border:1px solid var(--line);
+  border-radius:999px;background:rgba(11,12,14,.7);backdrop-filter:blur(14px)}
+.logo{font-weight:900;font-stretch:80%;letter-spacing:.02em;font-size:1.05rem;display:flex;align-items:center;gap:10px}
+.logo img{width:36px;height:36px;border-radius:50%;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.logo:hover img{transform:rotate(360deg)}
+.logo b{color:var(--red)}
+.nav-links{display:flex;gap:4px}
+.nav-links a{padding:8px 14px;border-radius:999px;font-size:.88rem;color:var(--mute);transition:.2s}
+.nav-links a:hover,.nav-links a.on{color:var(--cream);background:var(--ink-3)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:700;font-size:.92rem;
+  background:var(--red);color:var(--ink);border:0;cursor:pointer;transition:transform .2s,background .2s;white-space:nowrap}
+.btn:hover{background:var(--cream);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--cream);background:transparent}
+.btn .arr{transition:transform .2s}.btn:hover .arr{transform:translateX(4px)}
+.burger{display:none;background:none;border:0;color:var(--cream);font-size:1.4rem;cursor:pointer;padding:6px 10px}
+
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:140px 0 80px;overflow:hidden}
+.pitch{position:absolute;inset:0;z-index:0;opacity:.5;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse at 70% 40%,#000 10%,transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;width:100%}
+.hero h1{font-size:clamp(3rem,8.6vw,8.4rem);margin:22px 0 28px}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:inline-block;transform:translateY(105%);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .line:nth-child(2) span{animation-delay:.12s}
+.hero h1 .line:nth-child(3) span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--red);font-stretch:125%;font-weight:800;font-size:.62em;vertical-align:.2em}
+@keyframes rise{to{transform:none}}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.ball-wrap{position:relative;aspect-ratio:1;max-width:440px;justify-self:end;width:100%}
+.ball{width:100%;height:100%;filter:drop-shadow(0 40px 80px rgba(255,61,46,.35));transition:transform .1s linear}
+.orbit{position:absolute;inset:-6%;border:1px dashed var(--line);border-radius:50%;animation:spin 40s linear infinite}
+.orbit span{position:absolute;top:50%;left:-6px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{position:absolute;padding:10px 14px;border-radius:12px;background:rgba(18,20,24,.85);border:1px solid var(--line);backdrop-filter:blur(8px);font-size:.8rem}
+.chip b{display:block;font-size:1.3rem;font-stretch:75%;font-weight:900}
+.chip.a{top:6%;left:-8%}.chip.b{bottom:10%;right:-4%}
+.chip{z-index:3}
+/* hero photo card: the ball now orbits the bottom-left corner of the photo */
+.hero-card{aspect-ratio:824/844;max-width:460px}
+.hero-card .frame{position:absolute;inset:0;border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 90px rgba(0,0,0,.55)}
+.hero-card .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform .2s linear}
+.hero-card .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,12,14,.75)),linear-gradient(90deg,rgba(255,61,46,.18),transparent 40%);pointer-events:none}
+.ball-pos{position:absolute;width:36%;aspect-ratio:1;left:-14%;bottom:-10%;z-index:2}
+.ball-pos .orbit{inset:-14%}
+.scroll-cue{position:absolute;bottom:20px;display:none;left:50%;transform:translateX(-50%);z-index:2;color:var(--mute)}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:22px 0;background:var(--ink-2)}
+.marquee-track{display:flex;gap:48px;width:max-content;animation:mq 30s linear infinite}
+.marquee span{font-weight:900;font-stretch:70%;font-size:2.4rem;text-transform:uppercase;white-space:nowrap;display:flex;align-items:center;gap:48px}
+.marquee span::after{content:"●";color:var(--red);font-size:.8rem}
+.marquee .o{-webkit-text-stroke:1px var(--cream);color:transparent}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:60px}
+.stat{padding:34px 28px;border-right:1px solid var(--line);background:var(--ink-2)}
+.stat:last-child{border-right:0}
+.stat .n{font-size:clamp(3rem,6vw,4.8rem);font-weight:900;font-stretch:65%;line-height:1}
+.stat .n sup{color:var(--red);font-size:.45em}
+.stat p{color:var(--mute);font-size:.92rem;margin-top:8px}
+
+/* about / duality */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.portrait{aspect-ratio:4/5;border-radius:var(--r);border:1px solid var(--line);position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#20242c,#0e1013)}
+.portrait .badge-art{position:absolute;width:96px;height:auto;aspect-ratio:1;left:16px;top:16px;border-radius:50%;z-index:2;filter:drop-shadow(0 10px 24px rgba(0,0,0,.55));
+  animation:bob 7s ease-in-out infinite}
+.portrait .photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s,transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.portrait .photo.off{opacity:0;transform:scale(1.06)}
+.portrait::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,transparent 50%,rgba(11,12,14,.85))}
+.portrait .tag{z-index:2}
+@keyframes bob{50%{transform:translateY(-10px) rotate(-2deg)}}
+.portrait .tag{position:absolute;left:18px;bottom:18px;right:18px;display:flex;justify-content:space-between;align-items:end}
+.portrait .tag b{font-size:1.6rem;font-stretch:70%;font-weight:900;text-transform:uppercase;line-height:1}
+.switch{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:5px;margin:28px 0 24px;position:relative;background:var(--ink-2)}
+.switch button{position:relative;z-index:1;background:none;border:0;color:var(--mute);padding:11px 24px;font:700 .92rem var(--display);cursor:pointer;border-radius:999px;transition:color .3s}
+.switch button.on{color:var(--ink)}
+.switch .pill{position:absolute;top:5px;bottom:5px;left:5px;border-radius:999px;background:var(--cream);transition:all .4s cubic-bezier(.2,.8,.2,1)}
+.duo{display:grid}
+.duo>div{grid-area:1/1;transition:opacity .45s,transform .45s}
+.duo>div.hide{opacity:0;transform:translateY(12px);pointer-events:none}
+.duo ul{list-style:none;display:grid;gap:12px;margin-top:18px}
+.duo li{display:flex;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--ink-2)}
+.duo li i{font-style:normal;color:var(--red);font-family:var(--mono);font-size:.8rem;padding-top:3px}
+
+/* timeline */
+.tl-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.tl-ctrl{display:flex;gap:8px}
+.tl-ctrl button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:none;color:var(--cream);cursor:pointer;font-size:1.1rem;transition:.2s}
+.tl-ctrl button:hover{background:var(--cream);color:var(--ink)}
+.timeline{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 24px 30px;margin-top:20px;cursor:grab;scrollbar-width:none;
+  padding-left:max(24px,calc((100vw - var(--max))/2 + 24px))}
+.timeline::-webkit-scrollbar{display:none}
+.timeline.drag{cursor:grabbing;scroll-snap-type:none}
+.tcard{flex:0 0 320px;scroll-snap-align:start;border:1px solid var(--line);border-radius:var(--r);padding:28px;background:var(--ink-2);position:relative;transition:transform .3s,border-color .3s;user-select:none}
+.tcard:hover{transform:translateY(-6px);border-color:var(--red)}
+.tcard .yr{font-size:3.6rem;font-weight:900;font-stretch:62%;line-height:1;color:transparent;-webkit-text-stroke:1px var(--cream)}
+.tcard:hover .yr{color:var(--red);-webkit-text-stroke-color:var(--red)}
+.tcard h3{font-size:1.5rem;margin:18px 0 10px}
+.tcard p{color:var(--mute);font-size:.95rem}
+.tcard::before{content:"";position:absolute;top:-21px;left:28px;width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 6px rgba(255,61,46,.15)}
+.tl-rail{height:1px;background:var(--line);margin:0 24px;position:relative;top:20px}
+.tcard .thumb{display:block;width:calc(100% + 56px);max-width:none;margin:-28px -28px 22px;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r) var(--r) 0 0;
+  filter:grayscale(.85) contrast(1.05);transition:filter .4s;pointer-events:none}
+.tcard:hover .thumb{filter:none}
+
+/* moments gallery */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;grid-auto-flow:dense;gap:14px;margin-top:44px}
+.gallery figure{position:relative;overflow:hidden;border-radius:var(--r);border:1px solid var(--line);background:var(--ink-2);cursor:zoom-in}
+.gallery .w{grid-column:span 2}.gallery .t{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .5s;filter:saturate(.85)}
+.gallery figure:hover img{transform:scale(1.06);filter:none}
+.gallery .oval img{clip-path:ellipse(49% 49% at 50% 50%)}
+.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(11,12,14,.9));
+  font-size:.9rem;transform:translateY(100%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.gallery figure:hover figcaption,.gallery figure:focus-visible figcaption{transform:none}
+.gallery figcaption .mono{display:block;color:var(--red);font-size:.68rem;margin-bottom:2px}
+.lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;color:var(--cream)}
+.lb::backdrop{background:rgba(6,7,8,.92);backdrop-filter:blur(6px)}
+.lb .lb-in{width:100%;height:100%;display:grid;place-items:center;padding:70px 80px}
+.lb img{max-width:100%;max-height:calc(100vh - 170px);border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb img.oval{clip-path:ellipse(49% 49% at 50% 50%);border-radius:0;box-shadow:none}
+.lb p{margin-top:14px;text-align:center;color:var(--mute)}
+.lb button{position:fixed;width:52px;height:52px;border-radius:50%;border:1px solid var(--line);background:rgba(18,20,24,.8);color:var(--cream);font-size:1.2rem;cursor:pointer}
+.lb button:hover{background:var(--cream);color:var(--ink)}
+.lb .x{top:20px;right:20px}.lb .pv{left:20px;top:50%}.lb .nx{right:20px;top:50%}
+
+/* coaching photo strip + background */
+.coach-bg{position:absolute;inset:0 0 auto 0;height:560px;background:url(images/hero/bg-coaching-bench.jpg) center/cover;opacity:.16;filter:grayscale(1) blur(2px);
+  mask-image:linear-gradient(#000,transparent);-webkit-mask-image:linear-gradient(#000,transparent);pointer-events:none}
+#coaching .wrap{position:relative}
+.coach-strip{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:18px;margin-top:18px}
+.coach-strip figure{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3}
+.coach-strip img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.coach-strip figure:hover img{transform:scale(1.05)}
+.coach-strip figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;background:rgba(11,12,14,.8);backdrop-filter:blur(6px);font-size:.82rem}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.svc{border:1px solid var(--line);border-radius:var(--r);padding:30px;background:var(--ink-2);position:relative;overflow:hidden;transform-style:preserve-3d;transition:border-color .3s}
+.svc:hover{border-color:#444a55}
+.svc::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,50%),rgba(255,61,46,.12),transparent 40%);opacity:0;transition:opacity .3s;pointer-events:none}
+.svc:hover::after{opacity:1}
+.svc .ix{font-family:var(--mono);color:var(--red);font-size:.8rem}
+.svc h3{font-size:2rem;margin:40px 0 12px}
+.svc p{color:var(--mute)}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.tier{border:1px solid var(--line);border-radius:var(--r);padding:30px;display:flex;flex-direction:column;gap:14px;transition:.3s;background:var(--ink)}
+.tier.feat{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.tier.feat .tmute{color:#555}
+.tier .price{font-size:4.2rem;font-weight:900;font-stretch:62%;line-height:1}
+.tier .price small{font-size:1rem;font-stretch:100%;font-weight:500}
+.tmute{color:var(--mute);font-size:.95rem}
+.tier .btn{margin-top:auto;justify-content:center}
+.tier.feat .btn{background:var(--ink);color:var(--cream)}
+.tier:hover{transform:translateY(-4px)}
+.badge{align-self:flex-start;background:var(--red);color:var(--ink);font-family:var(--mono);font-size:.7rem;padding:4px 10px;border-radius:999px;letter-spacing:.1em}
+.academy{margin-top:18px;border:1px solid var(--line);border-radius:var(--r);display:grid;grid-template-columns:1fr 2fr;overflow:hidden}
+.academy>div:first-child{padding:34px;background:var(--red);color:var(--ink)}
+.academy>div:first-child h3{font-size:2.2rem}
+.acad-list{display:grid;grid-template-columns:repeat(3,1fr)}
+.acad-list div{padding:30px;border-left:1px solid var(--line)}
+.acad-list b{display:block;font-size:1.1rem;margin-bottom:8px}
+.acad-list p{color:var(--mute);font-size:.92rem}
+
+/* quiz */
+.quiz{border:1px solid var(--line);border-radius:28px;background:var(--ink-2);padding:clamp(26px,5vw,60px);display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;margin-top:40px}
+.qbar{height:4px;background:var(--line);border-radius:4px;overflow:hidden;margin-bottom:28px}
+.qbar i{display:block;height:100%;width:0;background:var(--red);transition:width .4s}
+.qtext{font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:800;font-stretch:85%;line-height:1.15;margin-bottom:24px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--ink);color:var(--cream);font:500 1rem var(--display);cursor:pointer;transition:.2s;display:flex;gap:14px;align-items:center}
+.opt:hover{border-color:var(--red);transform:translateX(4px)}
+.opt kbd{font-family:var(--mono);font-size:.75rem;border:1px solid var(--line);border-radius:6px;padding:2px 7px;color:var(--mute)}
+.result{display:none}
+.result.show{display:block;animation:fade .5s}
+.gauge{font-size:6rem;font-weight:900;font-stretch:62%;line-height:1;color:var(--red)}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+
+/* book */
+.book-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.cover-stage{perspective:1400px;display:grid;place-items:center;padding:30px}
+.cover{width:min(340px,80%);aspect-ratio:700/1112;border-radius:4px 10px 10px 4px;position:relative;transform:rotateY(-22deg) rotateX(6deg);transition:transform .2s;
+  box-shadow:30px 40px 80px rgba(0,0,0,.6);transform-style:preserve-3d}
+.cover img{width:100%;height:100%;object-fit:cover;border-radius:inherit;display:block}
+.cover::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(90deg,rgba(0,0,0,.35) 0,rgba(255,255,255,.12) 3%,transparent 7%,transparent 70%,rgba(255,255,255,.08))}
+.cover::before{content:"";position:absolute;right:-14px;top:4px;bottom:4px;width:14px;background:repeating-linear-gradient(#ddd 0 1px,#bbb 1px 2px);transform:rotateY(90deg);transform-origin:left}
+.cover .ct{font-weight:900;font-stretch:62%;text-transform:uppercase;font-size:2.4rem;line-height:.9;margin-top:auto}
+.cover .ct span{color:var(--red)}
+.cover .seam{height:2px;background:repeating-linear-gradient(90deg,var(--red) 0 8px,transparent 8px 14px);margin:18px 0}
+.chapters{margin-top:26px;border-top:1px solid var(--line)}
+.ch{border-bottom:1px solid var(--line)}
+.ch button{width:100%;background:none;border:0;color:var(--cream);display:flex;justify-content:space-between;align-items:center;padding:20px 0;font:800 1.25rem var(--display);font-stretch:85%;text-transform:uppercase;cursor:pointer;text-align:left;gap:16px}
+.ch button span:first-child{display:flex;gap:16px;align-items:baseline}
+.ch button i{font-style:normal;font-family:var(--mono);font-size:.75rem;color:var(--red)}
+.ch .plus{transition:transform .3s;font-weight:400;font-size:1.6rem}
+.ch.open .plus{transform:rotate(45deg)}
+.ch .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s}
+.ch.open .body{grid-template-rows:1fr}
+.ch .body>p{overflow:hidden;color:var(--mute);padding-left:46px}
+.ch.open .body>p{padding-bottom:20px}
+.waitlist{display:flex;gap:8px;margin-top:30px;border:1px solid var(--line);border-radius:999px;padding:6px;background:var(--ink-2);max-width:520px}
+.waitlist input{flex:1;background:none;border:0;color:var(--cream);padding:0 16px;font:1rem var(--display);outline:none;min-width:0}
+.perks{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;color:var(--mute);font-size:.88rem}
+.perks span::before{content:"✓ ";color:var(--red)}
+.formnote{margin-top:12px;font-size:.9rem;color:var(--gold);min-height:1.2em}
+
+/* let grid columns shrink below their content's natural width (prevents sideways scroll on phones) */
+.hero .wrap>*,.about-grid>*,.book-grid>*,.movie-grid>*,.quiz>*,.kit>*,.social>*{min-width:0}
+
+/* movie */
+.movie-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.screen{position:relative;aspect-ratio:16/9;border-radius:var(--r);overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 40px 90px rgba(0,0,0,.5)}
+.screen img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15) brightness(.55);transform:scale(1.04);transition:transform 6s ease-out,filter .6s}
+.screen:hover img{transform:scale(1.12);filter:grayscale(.4) contrast(1.1) brightness(.6)}
+.screen::before,.screen::after{content:"";position:absolute;left:0;right:0;height:11%;background:#000;z-index:2}
+.screen::before{top:0}.screen::after{bottom:0}
+.screen .play{position:absolute;inset:0;z-index:3;display:grid;place-items:center;align-content:center;gap:14px;text-align:center}
+.screen .play i{width:76px;height:76px;border-radius:50%;border:1.5px solid var(--cream);display:grid;place-items:center;font-style:normal;font-size:1.4rem;padding-left:5px;
+  background:rgba(11,12,14,.35);backdrop-filter:blur(4px);animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(255,61,46,.18);border-color:var(--red)}}
+.screen .rec{position:absolute;top:calc(11% + 14px);left:16px;z-index:3;display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em}
+.screen .rec::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--red);animation:blink 1.2s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.movie-title{font-size:clamp(3rem,7.5vw,6.2rem)}
+.movie-title small{display:block;font-size:.3em;font-stretch:100%;letter-spacing:.02em;color:var(--red);margin-top:10px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+.facts span{border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.85rem;color:var(--mute)}
+.facts b{color:var(--cream);font-weight:700}
+.partner{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding-bottom:3px;border-bottom:1px solid var(--line);color:var(--cream);font-weight:600;font-size:.95rem;transition:border-color .25s,color .25s}
+.partner:hover{color:var(--red);border-color:var(--red)}
+.partner .arr{transition:transform .25s}.partner:hover .arr{transform:translateX(4px)}
+.partner-note{display:block;margin-top:8px;font-size:.85rem;color:var(--mute);min-height:1.1em}
+
+/* kit */
+.kit{background:var(--red);color:var(--ink);border-radius:28px;padding:clamp(30px,6vw,70px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;overflow:hidden;position:relative}
+.kit h2{margin-top:0}
+.kit .lede{color:#3a0f0b}
+.kit-items{display:grid;gap:12px}
+.kit-items div{background:var(--ink);color:var(--cream);border-radius:16px;padding:20px 22px;display:flex;justify-content:space-between;align-items:center;transition:transform .3s}
+.kit-items div:hover{transform:translateX(-8px) rotate(-.6deg)}
+.kit-items b{font-size:1.1rem}
+.kit-items small{color:var(--mute);display:block;font-size:.85rem}
+.kit-items .kit-docs{background:none;padding:10px 0 26px;display:flex;justify-content:center;gap:0;position:relative;height:250px}
+.kit-items .kit-docs:hover{transform:none}
+.kit-docs img{width:170px;height:auto;border-radius:6px;box-shadow:0 20px 40px rgba(0,0,0,.35);position:absolute;top:0;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.kit-docs img:first-child{transform:translateX(-62px) rotate(-7deg);z-index:2}
+.kit-docs img:last-child{transform:translateX(62px) rotate(6deg)}
+.kit-docs:hover img:first-child{transform:translateX(-100px) rotate(-10deg) translateY(-8px)}
+.kit-docs:hover img:last-child{transform:translateX(100px) rotate(9deg) translateY(-8px)}
+.kit .btn{background:var(--ink);color:var(--cream)}
+.kit .btn:hover{background:var(--cream);color:var(--ink)}
+
+/* social */
+.social{display:grid;grid-template-columns:340px 1fr;gap:22px;margin-top:40px;align-items:start}
+.s-tabs{display:grid;gap:10px;position:sticky;top:100px}
+.s-tab{display:flex;align-items:center;gap:16px;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--ink);color:var(--cream);
+  cursor:pointer;text-align:left;font:inherit;transition:border-color .25s,transform .25s,background .25s;position:relative;overflow:hidden}
+.s-tab::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c);transform:scaleY(0);transition:transform .3s}
+.s-tab svg{width:26px;height:26px;fill:var(--c);flex:none}
+.s-tab span{flex:1;display:grid;min-width:0}
+.s-tab small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.s-tab b{font-size:1.05rem}
+.s-tab small{color:var(--mute);font-family:var(--mono);font-size:.75rem}
+.s-tab i{font-style:normal;color:var(--mute);transition:transform .25s}
+.s-tab:hover{transform:translateX(4px);border-color:#444a55}
+.s-tab.on{background:var(--ink-3);border-color:var(--c)}
+.s-tab.on::before{transform:none}
+.s-tab.on i{transform:translateX(4px);color:var(--c)}
+.s-stage{border:1px solid var(--line);border-radius:22px;background:var(--ink);min-height:620px;padding:22px;position:relative;display:flex;flex-direction:column}
+.s-panel{display:none;flex:1;animation:fade .45s}
+.s-panel.on{display:flex;flex-direction:column;align-items:center}
+.s-panel iframe{border:0;border-radius:14px;width:100%;background:var(--ink-2)}
+.s-panel .yt{aspect-ratio:16/9}
+.s-panel .note{margin-top:14px;color:var(--mute);font-size:.88rem;text-align:center}
+.s-panel .tiktok-embed{margin:0 auto!important;max-width:100%!important}
+.s-open{align-self:center;margin-top:18px}
+.s-load{flex:1;display:grid;place-items:center;color:var(--mute);width:100%;min-height:400px}
+.s-load span{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--red);animation:spin 1s linear infinite}
+.s-card{margin:auto;text-align:center;max-width:430px;padding:30px 10px}
+.s-card .ring{width:120px;height:120px;border-radius:50%;margin:0 auto 20px;padding:4px;background:conic-gradient(from 210deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5,#feda75)}
+.s-card .ring img{width:100%;height:100%;border-radius:50%;border:4px solid var(--ink);background:var(--ink-2)}
+.s-card h3{font-size:2rem;margin-bottom:8px}
+.s-card p{color:var(--mute);margin-bottom:18px}
+
+/* cta / footer */
+.final{text-align:center;padding:160px 0;overflow:hidden}
+.final-bg{position:absolute;inset:0;background:url(images/hero/bg-walking-out.jpg) center 30%/cover;opacity:.32;filter:grayscale(.5)}
+.final-bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(11,12,14,.55),var(--ink) 75%)}
+.final .wrap{position:relative}
+.final h2{font-size:clamp(3.4rem,11vw,10rem)}
+.final .avatar{width:180px;height:180px;margin:0 auto 26px;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.final .avatar:hover{transform:rotate(-8deg) scale(1.06)}
+.final h2 .o{-webkit-text-stroke:1.5px var(--cream);color:transparent;transition:color .4s}
+.final h2:hover .o{color:var(--red);-webkit-text-stroke-color:var(--red)}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--mute);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+.socials{display:flex;gap:10px}
+.socials a{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;transition:.2s}
+.socials a:hover{background:var(--cream);color:var(--ink)}
+.socials svg{width:18px;height:18px;fill:currentColor}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media (max-width:960px){
+  .nav-links{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--ink-2);border:1px solid var(--line);border-radius:20px;padding:10px}
+  .nav-links.open{display:flex}
+  .burger{display:block}
+  nav .btn.desk{display:none}
+  .hero .wrap,.about-grid,.book-grid,.movie-grid,.quiz,.kit{grid-template-columns:1fr}
+  .ball-wrap{justify-self:center;max-width:300px;order:-1}
+  .hero-card{width:78%;max-width:320px;justify-self:end;margin-right:4px}
+  .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .gallery figcaption{transform:none;padding-top:30px}
+  .coach-strip{grid-template-columns:1fr}
+  .lb .lb-in{padding:70px 14px}.lb .pv,.lb .nx{top:auto;bottom:20px}
+  .chip.a{left:0}.chip.b{right:0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .svc-grid,.tiers,.acad-list,.academy,.social{grid-template-columns:1fr}
+  .s-tabs{position:static;grid-template-columns:1fr 1fr}
+  .s-tab{padding:14px}.s-tab i{display:none}
+  .s-stage{min-height:520px;padding:14px}
+  .acad-list div{border-left:0;border-top:1px solid var(--line)}
+  section{padding:90px 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}.hero h1 .line span{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="glow" id="glow"></div>
+
+<nav>
+  <a href="#top" class="logo"><img src="images/logo-badge-sm.png" width="36" height="36" alt="">AKEEM DODSON<b>.</b></a>
+  <div class="nav-links" id="navlinks">
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#coaching">Coaching</a>
+    <a href="#quiz">Pro Check</a>
+    <a href="#book">The Book</a>
+    <a href="#movie">The Movie</a>
+    <a href="#kit">Free Kit</a>
+    <a href="#social">Social</a>
+  </div>
+  <a class="btn desk" href="https://calendly.com/trainwithakeem" target="_blank" rel="noopener">Book a session <span class="arr">→</span></a>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="pitch"></div>
+  <div class="wrap">
+    <div>
+      <span class="mono eyebrow">High-performance mentorship for American cricketers</span>
+      <h1>
+        <span class="line"><span>I played</span></span>
+        <span class="line"><span>the game. <em>now</em></span></span>
+        <span class="line"><span>I teach the business.</span></span>
+      </h1>
+      <p class="lede">I'm Akeem Dodson, former USA national team wicketkeeper-batter. I help domestic players handle the business, politics and pressure of the professional game: the blueprint I had to learn the hard way.</p>
+      <div class="hero-cta">
+        <a class="btn" href="https://calendly.com/trainwithakeem" target="_blank" rel="noopener">Train with Akeem <span class="arr">→</span></a>
+        <a class="btn ghost" href="#quiz">Take the 60-second Pro Check</a>
+      </div>
+    </div>
+    <div class="ball-wrap hero-card">
+      <div class="frame"><img id="heroImg" src="images/hero/hero-batting.jpg" width="824" height="844" fetchpriority="high" alt="Akeem Dodson batting for the ICC Americas against Jamaica in Barbados"></div>
+      <div class="ball-pos">
+      <div class="orbit"><span></span></div>
+      <svg class="ball" id="ball" viewBox="0 0 200 200" aria-hidden="true">
+        <defs>
+          <radialGradient id="bg" cx="35%" cy="30%" r="75%">
+            <stop offset="0" stop-color="#ff6a4d"/><stop offset=".55" stop-color="#c8261a"/><stop offset="1" stop-color="#4a0b06"/>
+          </radialGradient>
+        </defs>
+        <circle cx="100" cy="100" r="92" fill="url(#bg)"/>
+        <path d="M60 18 C 95 70, 95 130, 60 182" fill="none" stroke="#f3eee4" stroke-width="2" opacity=".85"/>
+        <path d="M72 14 C 108 70, 108 130, 72 186" fill="none" stroke="#f3eee4" stroke-width="2" opacity=".85"/>
+        <g stroke="#f3eee4" stroke-width="1.6" opacity=".7">
+          <line x1="62" y1="30" x2="72" y2="27"/><line x1="70" y1="45" x2="81" y2="43"/><line x1="76" y1="62" x2="88" y2="61"/>
+          <line x1="79" y1="80" x2="91" y2="80"/><line x1="80" y1="100" x2="92" y2="100"/><line x1="79" y1="120" x2="91" y2="120"/>
+          <line x1="76" y1="138" x2="88" y2="139"/><line x1="70" y1="155" x2="81" y2="157"/><line x1="62" y1="170" x2="72" y2="173"/>
+        </g>
+        <ellipse cx="70" cy="55" rx="26" ry="14" fill="#fff" opacity=".12" transform="rotate(-30 70 55)"/>
+      </svg>
+      </div>
+      <div class="chip a"><span class="mono">USA debut</span><b>2008</b></div>
+      <div class="chip b"><span class="mono">WT20 Qualifiers</span><b>2013 · 2015</b></div>
+    </div>
+  </div>
+  <span class="scroll-cue mono">Scroll ↓</span>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Passion</span><span class="o">Perseverance</span><span>Pride</span><span class="o">East New York</span><span>To the world stage</span><span class="o">Train smarter</span><span>Play better</span><span class="o">Win consistently</span>
+    <span>Passion</span><span class="o">Perseverance</span><span>Pride</span><span class="o">East New York</span><span>To the world stage</span><span class="o">Train smarter</span><span>Play better</span><span class="o">Win consistently</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="rv">
+        <div class="portrait">
+          <!-- The Athlete / CEO switch crossfades these two photos (data-k matches the switch buttons) -->
+          <img class="photo" data-k="athlete" src="images/about/about-athlete.jpg" width="800" height="1000" loading="lazy" alt="Akeem Dodson in his Los Angeles Lashings kit, arms crossed, on the outfield">
+          <img class="photo off" data-k="ceo" src="images/about/about-ceo.jpg" width="800" height="1000" loading="lazy" alt="Akeem Dodson smiling at an ICC high-performance seminar">
+          <img class="badge-art" src="images/logo-badge.png" width="600" height="600" loading="lazy" alt="Illustration of Akeem Dodson batting, with the More Than A Cricketer wordmark">
+          <div class="tag"><b>The American<br>Cricketer</b><span class="mono">LHB · WK</span></div>
+        </div>
+      </div>
+      <div class="rv">
+        <span class="mono eyebrow">From East New York to the world stage</span>
+        <h2>More than a cricketer.</h2>
+        <p class="lede">I grew up in New York with no structured academy. My path ran through club cricket, regional trials and selection politics, all the way to more than a decade wearing the USA crest. Along the way I saw gifted players left behind because nobody taught them how the industry works.</p>
+        <p class="lede" style="margin-top:14px">A professional cricketer in America needs two skill sets:</p>
+        <div class="switch" id="switch">
+          <span class="pill"></span>
+          <button class="on" data-k="athlete">The Athlete</button>
+          <button data-k="ceo">The CEO</button>
+        </div>
+        <div class="duo">
+          <div data-p="athlete">
+            <ul>
+              <li><i>01</i><span><b>Technical mastery.</b> Batting, keeping, playing spin, under real match pressure.</span></li>
+              <li><i>02</i><span><b>Pro habits.</b> Sleep, hydration and mental reps, tracked daily.</span></li>
+              <li><i>03</i><span><b>Flow state.</b> Performing when selection is on the line.</span></li>
+            </ul>
+          </div>
+          <div data-p="ceo" class="hide">
+            <ul>
+              <li><i>01</i><span><b>The business of you.</b> Your LLC, your brand, your contracts.</span></li>
+              <li><i>02</i><span><b>The selection matrix.</b> How decisions really get made, and how to get noticed.</span></li>
+              <li><i>03</i><span><b>Life after cricket.</b> I moved into entrepreneurship and project management. Plan your second act early.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats rv">
+      <div class="stat"><div class="n"><span data-count="10">0</span><sup>+</sup></div><p>Years with Team USA</p></div>
+      <div class="stat"><div class="n"><span data-count="2006">0</span></div><p>ICC U19 World Cup</p></div>
+      <div class="stat"><div class="n"><span data-count="2">0</span><sup>×</sup></div><p>World T20 Qualifiers (2013, 2015)</p></div>
+      <div class="stat"><div class="n"><span data-count="1">0</span><sup>★</sup></div><p>WT20Q record: most dismissals by a keeper</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey" style="padding-bottom:80px">
+  <div class="wrap tl-head rv">
+    <div>
+      <span class="mono eyebrow">The journey · drag to explore</span>
+      <h2>The road<br>I walked.</h2>
+    </div>
+    <div class="tl-ctrl"><button id="tlPrev" aria-label="Previous">←</button><button id="tlNext" aria-label="Next">→</button></div>
+  </div>
+  <div class="tl-rail"></div>
+  <div class="timeline" id="timeline">
+    <article class="tcard"><div class="yr">1987</div><h3>Born in NYC</h3><p>Grew up in New York with no academy, just club cricket and a lot of determination.</p></article>
+    <article class="tcard"><img class="thumb" src="images/media/love-cricket-2003.jpg" width="640" height="570" loading="lazy" draggable="false" alt="Poster-style artwork of Akeem batting, 2003"><div class="yr">2003</div><h3>USA U19 pathway</h3><p>Entered the national youth setup, learning what elite standards look like.</p></article>
+    <article class="tcard"><div class="yr">2006</div><h3>U19 World Cup</h3><p>Represented the USA at the ICC Under-19 World Cup.</p></article>
+    <article class="tcard"><div class="yr">2008</div><h3>Senior debut</h3><p>Earned a senior USA cap as a left-handed wicketkeeper-batter.</p></article>
+    <article class="tcard"><div class="yr">2013</div><h3>WT20 Qualifier, UAE</h3><p>First World T20 Qualifier with the USA, in Sharjah.</p></article>
+    <article class="tcard"><img class="thumb" src="images/media/record-stumping-usa-v-jersey-2015.jpg" width="1200" height="708" loading="lazy" draggable="false" alt="Akeem completes a stumping against Jersey"><div class="yr">2015</div><h3>The record breaker</h3><p>Six dismissals against Jersey at the WT20 Qualifier in Ireland: the most by a keeper or fielder in the tournament's history.</p></article>
+    <article class="tcard"><img class="thumb" src="images/media/appeal-usa-v-oman.jpg" width="506" height="506" loading="lazy" draggable="false" alt="Akeem appeals after breaking the stumps against Oman"><div class="yr">2017</div><h3>Final USA appearance</h3><p>Closed out international duty and moved into business and coaching.</p></article>
+    <article class="tcard"><img class="thumb" src="images/media/coaching-usa-u19.jpg" width="1200" height="628" loading="lazy" draggable="false" alt="Akeem with a USA U19 squad on coaching duty"><div class="yr">Now</div><h3>Author · Mentor · Founder</h3><p>Founder of Sheffield's Elite Cricket Club &amp; Academy. Working to professionalize the American game.</p></article>
+  </div>
+</section>
+
+<!-- MOMENTS -->
+<section id="moments" style="padding-top:40px">
+  <div class="wrap">
+    <div class="rv">
+      <span class="mono eyebrow">Moments · tap to enlarge</span>
+      <h2>On the field.</h2>
+    </div>
+    <div class="gallery rv" id="gallery">
+      <figure class="w t" tabindex="0"><img src="images/media/back-drive-usa-v-namibia.jpg" width="1163" height="848" loading="lazy" alt="Akeem drives through the off side for the USA against Namibia"><figcaption><span class="mono">WT20 Qualifier · Ireland</span>USA vs Namibia</figcaption></figure>
+      <figure class="t" tabindex="0"><img src="images/media/pull-shot-usa-v-png.jpg" width="611" height="763" loading="lazy" alt="Akeem holds his pose after a pull shot against Papua New Guinea"><figcaption><span class="mono">WT20 Qualifier · Ireland</span>USA vs PNG</figcaption></figure>
+      <figure tabindex="0"><img src="images/media/high-fives-usa-v-bermuda.jpg" width="864" height="864" loading="lazy" alt="Akeem high-fives teammates after a wicket against Bermuda"><figcaption><span class="mono">Los Angeles</span>USA vs Bermuda</figcaption></figure>
+      <figure tabindex="0"><img src="images/media/slog-sweep-orlando-galaxy.jpg" width="1000" height="1000" loading="lazy" alt="Akeem plays a slog sweep for Orlando Galaxy"><figcaption><span class="mono">Minor League Cricket</span>Orlando Galaxy</figcaption></figure>
+      <figure class="w" tabindex="0"><img src="images/media/player-of-match-usa-v-jersey.jpg" width="1200" height="708" loading="lazy" alt="Akeem smiles holding a Player of the Match award at the WT20 Qualifier"><figcaption><span class="mono">WT20 Qualifier · Ireland</span>Player of the Match vs Jersey</figcaption></figure>
+      <figure class="w t oval" tabindex="0"><img src="images/media/leap-usa-v-jersey.jpg" width="1045" height="844" loading="lazy" alt="Akeem leaps in celebration behind the stumps against Jersey"><figcaption><span class="mono">Los Angeles</span>USA vs Jersey</figcaption></figure>
+      <figure tabindex="0"><img src="images/media/pull-orlando-galaxy.jpg" width="1000" height="1000" loading="lazy" alt="Akeem, wearing number 41, pulls a ball off his hip for Orlando Galaxy"><figcaption><span class="mono">Minor League Cricket</span>Orlando Galaxy</figcaption></figure>
+      <figure tabindex="0"><img src="images/media/out-to-bat-la-lashings.jpg" width="1000" height="1000" loading="lazy" alt="Akeem talks with his batting partner between deliveries for the LA Lashings"><figcaption><span class="mono">Minor League Cricket</span>LA Lashings</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<dialog class="lb" id="lb" aria-label="Photo viewer">
+  <div class="lb-in"><div><img id="lbImg" alt=""><p id="lbCap"></p></div></div>
+  <button class="x" id="lbX" aria-label="Close">✕</button>
+  <button class="pv" id="lbPv" aria-label="Previous photo">←</button>
+  <button class="nx" id="lbNx" aria-label="Next photo">→</button>
+</dialog>
+
+<!-- COACHING -->
+<section id="coaching" style="background:var(--ink-2);border-block:1px solid var(--line)">
+  <div class="coach-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="rv">
+      <span class="mono eyebrow">Coaching &amp; consulting</span>
+      <h2>Train smarter.<br>Play better.</h2>
+      <p class="lede">Virtual or in person. Send your batting or keeping footage when you book, and we get to work over Zoom or Google Meet.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc rv"><span class="ix">01 / Individual</span><h3>1-on-1 Coaching</h3><p>Batting, bowling, fielding and wicketkeeping, built around your game and your goals.</p></div>
+      <div class="svc rv"><span class="ix">02 / Squads</span><h3>Team Consulting</h3><p>Group sessions, workshops, team strategy and match analysis for clubs that want an edge.</p></div>
+      <div class="svc rv"><span class="ix">03 / Film room</span><h3>Video Analysis</h3><p>Frame-by-frame breakdowns, plus mental performance and flow-state analysis.</p></div>
+    </div>
+    <div class="coach-strip rv">
+      <figure><img src="images/media/coaching-ny-u19.jpg" width="1200" height="692" loading="lazy" alt="Akeem with a New York U19 squad in front of a USA Cricket banner"><figcaption>Coaching · New York U19</figcaption></figure>
+      <figure><img src="images/media/youth-clinic-barbados.jpg" width="760" height="710" loading="lazy" alt="Akeem leading a youth cricket clinic in Barbados"><figcaption>Youth clinic · Barbados</figcaption></figure>
+      <figure><img src="images/media/coaching-usa-u19.jpg" width="1200" height="628" loading="lazy" alt="Akeem with a USA U19 squad"><figcaption>Coaching staff · USA U19</figcaption></figure>
+    </div>
+    <div class="tiers">
+      <div class="tier rv"><span class="mono tmute">Beginner</span><div class="price">$49<small> / 30 min</small></div><p class="tmute">A focused session on one skill. A good first step.</p><a class="btn ghost" href="https://calendly.com/trainwithakeem" target="_blank" rel="noopener">Book Beginner</a></div>
+      <div class="tier feat rv"><span class="badge">MOST POPULAR</span><span class="mono tmute">Professional</span><div class="price">$89<small> / 60 min</small></div><p class="tmute">Full technical work plus game-plan and career guidance.</p><a class="btn" href="https://calendly.com/trainwithakeem" target="_blank" rel="noopener">Book Professional</a></div>
+      <div class="tier rv"><span class="mono tmute">Elite</span><div class="price">$199<small> / 2 hrs</small></div><p class="tmute">A deep-dive intensive: skills, video review and a pathway plan.</p><a class="btn ghost" href="https://calendly.com/trainwithakeem" target="_blank" rel="noopener">Book Elite</a></div>
+    </div>
+    <div class="academy rv">
+      <div><span class="mono">For academies &amp; clubs</span><h3 style="margin-top:14px">Bring the USA method to your facility.</h3></div>
+      <div class="acad-list">
+        <div><b>USA Method Masterclass</b><p>A one- or two-day weekend clinic: wicketkeeping, playing spin, field placement.</p></div>
+        <div><b>Team Advisory Retainer</b><p>A monthly high-performance director role for your program.</p></div>
+        <div><b>Curriculum Design</b><p>12-week, age-group curricula built to fit your program.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="rv">
+      <span class="mono eyebrow">Interactive · 5 questions</span>
+      <h2>Are you<br>pro-ready?</h2>
+    </div>
+    <div class="quiz rv">
+      <div>
+        <p class="lede">Talent is the entry ticket. This quick check scores the other half: the habits and the business side that decide who actually makes it.</p>
+        <p class="mono" style="color:var(--mute);margin-top:20px">Tip: press 1–3 on your keyboard</p>
+      </div>
+      <div>
+        <div class="qbar"><i id="qbar"></i></div>
+        <div id="qbox">
+          <p class="mono" id="qnum" style="color:var(--red);margin-bottom:12px"></p>
+          <p class="qtext" id="qtext"></p>
+          <div class="opts" id="opts"></div>
+        </div>
+        <div class="result" id="result">
+          <p class="mono" style="color:var(--mute)">Your Pro Score</p>
+          <div class="gauge"><span id="score">0</span>%</div>
+          <h3 id="rtitle" style="font-size:2rem;margin:10px 0"></h3>
+          <p class="lede" id="rtext"></p>
+          <div class="hero-cta" id="rcta"></div>
+          <button class="btn ghost" id="retry" style="margin-top:14px">Retake</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section id="book" style="background:var(--ink-2);border-block:1px solid var(--line)">
+  <div class="wrap book-grid">
+    <div class="cover-stage rv" id="coverStage">
+      <div class="cover" id="cover">
+        <img src="images/book-cover.jpg" width="700" height="1112" loading="lazy" alt="Book cover: How to Be a Professional Cricketer in America, a 3-step guide by Akeem Dodson">
+      </div>
+    </div>
+    <div class="rv">
+      <span class="mono eyebrow">The book · coming soon</span>
+      <h2>The roadmap<br>I never had.</h2>
+      <p class="lede"><b style="color:var(--cream)">A mentorship guide to getting you paid.</b> The full blueprint for building a professional career in American cricket, from club cricket to the Minor and Major Leagues.</p>
+      <div class="chapters" id="chapters">
+        <div class="ch"><button><span><i>01</i>The business of you</span><span class="plus">+</span></button><div class="body"><p>Set up your LLC, build your brand and treat your career like a company.</p></div></div>
+        <div class="ch"><button><span><i>02</i>The selection matrix</span><span class="plus">+</span></button><div class="body"><p>How selection decisions get made, and how to put yourself in the conversation.</p></div></div>
+        <div class="ch"><button><span><i>03</i>The pathway problem</span><span class="plus">+</span></button><div class="body"><p>Navigating from club cricket to the Minor and Major Leagues.</p></div></div>
+        <div class="ch"><button><span><i>04</i>Flow state</span><span class="plus">+</span></button><div class="body"><p>The mental side of performing when it matters most.</p></div></div>
+        <div class="ch"><button><span><i>05</i>Life after cricket</span><span class="plus">+</span></button><div class="body"><p>Building the second act before the first one ends.</p></div></div>
+      </div>
+      <!-- Signup forms post to api/subscribe.js with their data-list ("book" or "movie"); each list is its own Resend segment -->
+      <form class="waitlist" id="waitlist" data-endpoint="/api/subscribe" data-list="book">
+        <input type="email" name="email" required maxlength="320" autocomplete="email" placeholder="your@email.com" aria-label="Email address">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button class="btn" type="submit">Join waitlist <span class="arr">→</span></button>
+      </form>
+      <p class="formnote"></p>
+      <div class="perks"><span>Free Starter Kit</span><span>Early access</span><span>20% off launch price</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- MOVIE -->
+<section id="movie">
+  <div class="wrap movie-grid">
+    <div class="rv">
+      <span class="mono eyebrow">The movie · documentary series</span>
+      <h2 class="movie-title">Chasing the Dream.<small>An American Cricket Story</small></h2>
+      <p class="lede">The untold story of the last 20 years of USA Cricket, told through the 2006 and 2010 USA Under-19 World Cup squads: the first home-grown generation of American cricketers, and the experiment behind today's boom.</p>
+      <div class="facts"><span><b>Director</b> · Akeem Dodson</span><span><b>Now filming</b> · New York</span><span><b>Next</b> · Los Angeles</span></div>
+      <form class="waitlist" id="movielist" data-endpoint="/api/subscribe" data-list="movie">
+        <input type="email" name="email" required maxlength="320" autocomplete="email" placeholder="your@email.com" aria-label="Email address for movie updates">
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+        <button class="btn" type="submit">Join the squad <span class="arr">→</span></button>
+      </form>
+      <p class="formnote"></p>
+      <div class="perks"><span>Teaser first</span><span>Behind the scenes</span><span>Screening news</span></div>
+      <!-- PLACEHOLDER: set href to the new sponsorship packet link when it's ready (while it's "#", clicking shows "coming soon") -->
+      <a class="partner" id="partnerLink" href="#" target="_blank" rel="noopener">Partner with the film <span class="arr">→</span></a>
+      <span class="partner-note" aria-live="polite"></span>
+    </div>
+    <div class="rv">
+      <div class="screen">
+        <img src="images/media/fist-bump-la-lashings.jpg" width="1440" height="810" loading="lazy" alt="Akeem and his batting partner bump fists mid-innings for the LA Lashings, a placeholder frame for the documentary teaser">
+        <span class="rec">Filming · NYC</span>
+        <div class="play"><i>▶</i><span class="mono">Teaser coming soon</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KIT -->
+<section id="kit">
+  <div class="wrap">
+    <div class="kit rv">
+      <div>
+        <span class="mono">Free download</span>
+        <h2>The Aspiring Pro's Starter Kit.</h2>
+        <p class="lede">Three tools I wish I'd had at 18. Free, instant, no fluff.</p>
+        <a class="btn" style="margin-top:26px" href="https://morethanacricketer.gumroad.com/l/Free_pro_kit" target="_blank" rel="noopener">Get the free kit <span class="arr">→</span></a>
+      </div>
+      <div class="kit-items">
+        <div class="kit-docs" aria-label="Preview of the Starter Kit documents">
+          <img src="images/kit-resume-guide.jpg" width="600" height="776" loading="lazy" alt="First page of The Professional Cricket Resume guide">
+          <img src="images/kit-resume-template.jpg" width="600" height="776" loading="lazy" alt="First page of the Professional Cricketer Resume template">
+        </div>
+        <div><span><b>"Perfect Pitch" email script</b><small>Reach coaches and selectors the right way</small></span><span class="mono">01</span></div>
+        <div><span><b>6-Second Pro Cricket Resume</b><small>Template and guide</small></span><span class="mono">02</span></div>
+        <div><span><b>"Pro-Habits" daily tracker</b><small>Sleep, hydration, mental reps</small></span><span class="mono">03</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL -->
+<section id="social" style="background:var(--ink-2);border-block:1px solid var(--line)">
+  <div class="wrap">
+    <div class="rv">
+      <span class="mono eyebrow">Live from the feed</span>
+      <h2>Follow the<br>journey.</h2>
+      <p class="lede">Drills, match breakdowns and the business of the game, posted every week. These feeds update on their own.</p>
+    </div>
+    <div class="social rv">
+      <div class="s-tabs" role="tablist" aria-label="Social platforms">
+        <button class="s-tab on" role="tab" aria-selected="true" data-p="youtube" style="--c:#ff0033">
+          <svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          <span><b>YouTube</b><small data-h="youtube"></small></span><i>→</i>
+        </button>
+        <button class="s-tab" role="tab" aria-selected="false" data-p="instagram" style="--c:#e1306c">
+          <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 100 10.4 5.2 5.2 0 000-10.4zm0 8.6a3.4 3.4 0 110-6.8 3.4 3.4 0 010 6.8zm5.4-9.9a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg>
+          <span><b>Instagram</b><small data-h="instagram"></small></span><i>→</i>
+        </button>
+        <button class="s-tab" role="tab" aria-selected="false" data-p="tiktok" style="--c:#25f4ee">
+          <svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 01-3.8-4.2V2h-3.4v13.6a2.9 2.9 0 11-2-2.7V9.4a6.3 6.3 0 105.4 6.2V8.7a8.2 8.2 0 003.8 1.3V6.7z"/></svg>
+          <span><b>TikTok</b><small data-h="tiktok"></small></span><i>→</i>
+        </button>
+        <button class="s-tab" role="tab" aria-selected="false" data-p="facebook" style="--c:#1877f2">
+          <svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z"/></svg>
+          <span><b>Facebook</b><small data-h="facebook"></small></span><i>→</i>
+        </button>
+      </div>
+      <div class="s-stage">
+        <div class="s-panel on" data-p="youtube" role="tabpanel"></div>
+        <div class="s-panel" data-p="instagram" role="tabpanel"></div>
+        <div class="s-panel" data-p="tiktok" role="tabpanel"></div>
+        <div class="s-panel" data-p="facebook" role="tabpanel"></div>
+        <a class="btn s-open" id="sOpen" target="_blank" rel="noopener">Open on YouTube <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="final-bg" aria-hidden="true"></div>
+  <div class="wrap rv">
+    <img class="avatar" src="images/logo-avatar.png" width="600" height="600" loading="lazy" alt="Illustrated portrait of Akeem Dodson in a bucket hat and sunglasses">
+    <span class="mono eyebrow">Ready to get to work?</span>
+    <h2>Let's build <span class="o">your</span> career.</h2>
+    <a class="btn" href="https://calendly.com/trainwithakeem" target="_blank" rel="noopener">Book your session <span class="arr">→</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr"></span> Akeem Dodson · More Than A Cricketer</span>
+    <div class="socials">
+      <a href="https://www.instagram.com/akeemdodson.official" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 100 10.4 5.2 5.2 0 000-10.4zm0 8.6a3.4 3.4 0 110-6.8 3.4 3.4 0 010 6.8zm5.4-9.9a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg></a>
+      <a href="https://www.youtube.com/@morethanacricketer" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 00-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 00.5 6.2 31 31 0 000 12a31 31 0 00.5 5.8 3 3 0 002.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 002.1-2.1A31 31 0 0024 12a31 31 0 00-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+      <a href="https://www.tiktok.com/@iamspoogy" target="_blank" rel="noopener" aria-label="TikTok" id="ftTiktok"><svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 01-3.8-4.2V2h-3.4v13.6a2.9 2.9 0 11-2-2.7V9.4a6.3 6.3 0 105.4 6.2V8.7a8.2 8.2 0 003.8 1.3V6.7z"/></svg></a>
+      <a href="https://www.facebook.com/llevardodson/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 10-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0024 12z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+$('#yr').textContent=new Date().getFullYear();
+
+/* mobile nav */
+$('#burger').onclick=()=>$('#navlinks').classList.toggle('open');
+$$('#navlinks a').forEach(a=>a.onclick=()=>$('#navlinks').classList.remove('open'));
+
+/* cursor glow + ball parallax */
+const glow=$('#glow'), ball=$('#ball'), heroImg=$('#heroImg');
+let mx=innerWidth/2,my=innerHeight/2;
+addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;glow.style.left=mx+'px';glow.style.top=my+'px'});
+function tick(){
+  if(!reduce){
+    const r=scrollY*.25, dx=(mx/innerWidth-.5)*20, dy=(my/innerHeight-.5)*20;
+    ball.style.transform=`translate(${dx}px,${dy}px) rotate(${r}deg)`;
+    if(scrollY<innerHeight) heroImg.style.transform=`scale(1.08) translate(${-dx*.4}px,${-dy*.4+scrollY*.04}px)`;
+  }
+  requestAnimationFrame(tick);
+}
+tick();
+
+/* reveal + counters + active nav */
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(countUp);
+  io.unobserve(e.target);
+}),{threshold:.15});
+$$('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+function countUp(el){
+  const to=+el.dataset.count, start=to>1000?to-40:0, dur=1400, t0=performance.now();
+  const step=t=>{const p=Math.min((t-t0)/dur,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(start+(to-start)*e);if(p<1)requestAnimationFrame(step)};
+  reduce?el.textContent=to:requestAnimationFrame(step);
+}
+const secs=$$('section[id]'), links=$$('#navlinks a');
+addEventListener('scroll',()=>{
+  let cur='';secs.forEach(s=>{if(scrollY>=s.offsetTop-200)cur=s.id});
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur));
+},{passive:true});
+
+/* athlete / ceo switch */
+const sw=$('#switch'), pill=sw.querySelector('.pill');
+function setPill(b){pill.style.width=b.offsetWidth+'px';pill.style.left=b.offsetLeft+'px'}
+sw.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+  sw.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+  $$('.duo>div').forEach(p=>p.classList.toggle('hide',p.dataset.p!==b.dataset.k));
+  $$('.portrait .photo').forEach(p=>p.classList.toggle('off',p.dataset.k!==b.dataset.k));
+  setPill(b);
+});
+
+/* moments lightbox */
+const figs=$$('#gallery figure'), lb=$('#lb');let li=0;
+function showLb(i){li=(i+figs.length)%figs.length;const im=figs[li].querySelector('img'),cap=figs[li].querySelector('figcaption');
+  $('#lbImg').src=im.src;$('#lbImg').alt=im.alt;$('#lbImg').classList.toggle('oval',figs[li].classList.contains('oval'));$('#lbCap').textContent=cap.querySelector('.mono').textContent+' · '+cap.lastChild.textContent;
+  if(!lb.open)lb.showModal();}
+figs.forEach((f,i)=>{f.onclick=()=>showLb(i);f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();showLb(i)}}});
+$('#lbX').onclick=()=>lb.close();$('#lbPv').onclick=()=>showLb(li-1);$('#lbNx').onclick=()=>showLb(li+1);
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-in'))lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')showLb(li-1);if(e.key==='ArrowRight')showLb(li+1)});
+addEventListener('load',()=>setPill(sw.querySelector('.on')));
+addEventListener('resize',()=>setPill(sw.querySelector('.on')));
+
+/* timeline drag + buttons */
+const tl=$('#timeline');let down=false,sx,sl;
+tl.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;sx=e.pageX;sl=tl.scrollLeft;tl.classList.add('drag')});
+addEventListener('pointerup',()=>{down=false;tl.classList.remove('drag')});
+tl.addEventListener('pointermove',e=>{if(!down)return;tl.scrollLeft=sl-(e.pageX-sx)});
+$('#tlPrev').onclick=()=>tl.scrollBy({left:-340,behavior:'smooth'});
+$('#tlNext').onclick=()=>tl.scrollBy({left:340,behavior:'smooth'});
+
+/* service card spotlight + tilt */
+$$('.svc').forEach(c=>{
+  c.addEventListener('pointermove',e=>{
+    const r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+    c.style.setProperty('--mx',x+'px');c.style.setProperty('--my',y+'px');
+    if(!reduce)c.style.transform=`perspective(800px) rotateX(${(y/r.height-.5)*-6}deg) rotateY(${(x/r.width-.5)*6}deg)`;
+  });
+  c.addEventListener('pointerleave',()=>c.style.transform='');
+});
+
+/* book tilt + chapters */
+const stage=$('#coverStage'),cover=$('#cover');
+stage.addEventListener('pointermove',e=>{if(reduce)return;const r=stage.getBoundingClientRect();
+  cover.style.transform=`rotateY(${-22+((e.clientX-r.left)/r.width-.5)*30}deg) rotateX(${6-((e.clientY-r.top)/r.height-.5)*16}deg)`});
+stage.addEventListener('pointerleave',()=>cover.style.transform='');
+$$('.ch button').forEach(b=>b.onclick=()=>{
+  const ch=b.parentElement,open=ch.classList.contains('open');
+  $$('.ch').forEach(c=>c.classList.remove('open'));if(!open)ch.classList.add('open');
+});
+$('.ch').classList.add('open');
+
+/* waitlist */
+$('#partnerLink').addEventListener('click',e=>{
+  if(e.currentTarget.getAttribute('href')!=='#')return;
+  e.preventDefault();e.currentTarget.nextElementSibling.textContent='The new partnership packet is on its way. Join the squad above to hear when it drops.';
+});
+const SIGNUP_MSG={
+  book:{ok:"You're on the list. Check your inbox for the free Starter Kit.",already:"You're already on the list. We'll be in touch."},
+  movie:{ok:"You're in the squad. Check your inbox.",already:"You're already in the squad. Updates are on the way."}
+};
+$$('form[data-list]').forEach(f=>f.addEventListener('submit',async e=>{
+  e.preventDefault();const list=f.dataset.list,ep=f.dataset.endpoint,note=f.nextElementSibling,btn=f.querySelector('button');
+  const email=f.email.value.trim(),website=f.website.value;
+  if(btn.disabled)return;btn.disabled=true;btn.style.opacity=.6;note.textContent='Adding you to the list…';
+  try{
+    const r=await fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,list,website})});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok)throw new Error(d.error||'Something went wrong. Please try again.');
+    note.textContent=d.already?SIGNUP_MSG[list].already:SIGNUP_MSG[list].ok;f.reset();
+  }catch(err){note.textContent=err.message&&!/fetch|JSON/i.test(err.message)?err.message:'Something went wrong. Please try again.'}
+  finally{btn.disabled=false;btn.style.opacity=''}
+}));
+
+/* pro-readiness quiz */
+const Q=[
+  {q:"Your highlight footage is…",o:[["Edited, uploaded and ready to send",3],["Somewhere on my phone",1],["What highlight footage?",0]]},
+  {q:"When a selector or coach emails you back, you…",o:[["Have a pitch and resume ready to go",3],["Would figure out what to say",1],["Have never contacted one",0]]},
+  {q:"Your daily habits (sleep, hydration, mental reps)…",o:[["Are tracked every day",3],["Are decent when I remember",1],["Aren't really a thing",0]]},
+  {q:"Do you understand how selection works in the US system?",o:[["Yes, I know the pathway and the people",3],["Some of it",1],["Honestly, no",0]]},
+  {q:"Is your cricket set up as a business (brand, LLC, contracts)?",o:[["Yes, it's structured",3],["I've thought about it",1],["Never considered it",0]]},
+];
+let qi=0,pts=0;
+function renderQ(){
+  const d=Q[qi];$('#qnum').textContent=`Question ${qi+1} / ${Q.length}`;$('#qtext').textContent=d.q;
+  $('#qbar').style.width=(qi/Q.length*100)+'%';
+  $('#opts').innerHTML='';d.o.forEach(([t,v],i)=>{
+    const b=document.createElement('button');b.className='opt';b.innerHTML=`<kbd>${i+1}</kbd><span></span>`;b.lastChild.textContent=t;
+    b.onclick=()=>answer(v);$('#opts').appendChild(b);
+  });
+}
+function answer(v){pts+=v;qi++;qi<Q.length?renderQ():showResult()}
+function showResult(){
+  $('#qbar').style.width='100%';$('#qbox').style.display='none';$('#result').classList.add('show');
+  const s=Math.round(pts/(Q.length*3)*100);let n=0;const el=$('#score');
+  const iv=setInterval(()=>{el.textContent=n;if(n++>=s)clearInterval(iv)},14);
+  const kit='<a class="btn" href="https://morethanacricketer.gumroad.com/l/Free_pro_kit" target="_blank" rel="noopener">Get the free Starter Kit →</a>';
+  const book='<a class="btn ghost" href="https://calendly.com/trainwithakeem" target="_blank" rel="noopener">Book a session</a>';
+  let t,x;
+  if(s>=75){t='Pro-ready mindset';x='You treat your career like a business. An Elite session can sharpen the details and map your next move.'}
+  else if(s>=40){t='On the pathway';x="The foundations are there, with gaps in the business side. A Professional session plus the Starter Kit will close them fast."}
+  else{t='Raw talent, no blueprint';x="This is where most gifted players get left behind. Start with the free Starter Kit. It's built for exactly this stage."}
+  $('#rtitle').textContent=t;$('#rtext').textContent=x;$('#rcta').innerHTML=kit+book;
+}
+$('#retry').onclick=()=>{qi=0;pts=0;$('#result').classList.remove('show');$('#qbox').style.display='';renderQ()};
+addEventListener('keydown',e=>{
+  if(!$('#result').classList.contains('show')&&['1','2','3'].includes(e.key)){
+    const r=$('#quiz').getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0){const b=$$('#opts .opt')[+e.key-1];b&&b.click()}
+  }
+});
+renderQ();
+
+/* ───────── Social feeds ─────────
+   Edit these settings to change accounts. Each feed loads only when its tab is opened.
+   instagram.beholdFeedId: Instagram has no free official live-feed embed. Create a free feed at
+   behold.so, connect your Instagram, and paste its feed ID here for an auto-updating grid.
+   instagram.posts: or paste up to 3 post URLs to feature (these don't update on their own). */
+const SOCIAL={
+  youtube:{handle:'@morethanacricketer',url:'https://www.youtube.com/@morethanacricketer',channelId:'UCuAmkWnz14PFby_ljbew4xQ'},
+  // Keep this on the cricket Instagram account.
+  instagram:{handle:'@akeemdodson.official',url:'https://www.instagram.com/akeemdodson.official',beholdFeedId:'',posts:[]},
+  tiktok:{handle:'@iamspoogy',url:'https://www.tiktok.com/@iamspoogy'},
+  facebook:{handle:'llevardodson',url:'https://www.facebook.com/llevardodson/'}
+};
+const NAMES={youtube:'YouTube',instagram:'Instagram',tiktok:'TikTok',facebook:'Facebook'};
+$$('[data-h]').forEach(el=>el.textContent=SOCIAL[el.dataset.h].handle);
+$('#ftTiktok').href=SOCIAL.tiktok.url;
+const loaded={};
+function addScript(src,module){
+  if(document.querySelector(`script[src="${src}"]`))return;
+  const s=document.createElement('script');s.src=src;s.async=true;if(module)s.type='module';document.body.appendChild(s);
+}
+const spinner='<div class="s-load"><span></span></div>';
+const BUILD={
+  youtube(p){
+    const list='UU'+SOCIAL.youtube.channelId.slice(2); // the channel's "uploads" playlist: always the newest videos
+    p.innerHTML=`<iframe class="yt" loading="lazy" title="Latest YouTube videos from More Than A Cricketer"
+      src="https://www.youtube-nocookie.com/embed/videoseries?list=${list}"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      <p class="note">Newest upload first. Use the playlist button (top right of the player) to browse every video.</p>`;
+  },
+  instagram(p){
+    const ig=SOCIAL.instagram;
+    if(ig.beholdFeedId){
+      p.innerHTML=`<behold-widget feed-id="${ig.beholdFeedId}" style="width:100%"></behold-widget>`;
+      addScript('https://w.behold.so/widget.js',true);
+    }else if(ig.posts.length){
+      p.innerHTML=ig.posts.map(u=>`<blockquote class="instagram-media" data-instgrm-permalink="${u}" data-instgrm-version="14" style="width:100%;max-width:420px;margin:0 auto 14px"></blockquote>`).join('');
+      window.instgrm?window.instgrm.Embeds.process():addScript('https://www.instagram.com/embed.js');
+    }else{
+      p.innerHTML=`<div class="s-card"><div class="ring"><img src="images/logo-badge-sm.png" alt=""></div>
+        <h3>${ig.handle}</h3><p>Behind-the-scenes training, match days and life as an American cricketer.</p>
+        <a class="btn" href="${ig.url}" target="_blank" rel="noopener">Follow on Instagram <span class="arr">→</span></a></div>`;
+    }
+  },
+  tiktok(p){
+    // TikTok's creator embed as a plain iframe: shows the profile and newest videos, no extra script
+    const h=SOCIAL.tiktok.handle.replace('@','');
+    p.innerHTML=`<iframe loading="lazy" title="Latest TikTok videos" src="https://www.tiktok.com/embed/@${encodeURIComponent(h)}"
+      style="max-width:780px;height:580px" allow="encrypted-media; fullscreen"></iframe>`;
+  },
+  facebook(p){
+    const w=Math.min(500,Math.max(280,Math.floor(p.clientWidth||500)));
+    const src='https://www.facebook.com/plugins/page.php?href='+encodeURIComponent(SOCIAL.facebook.url)+
+      `&tabs=timeline&width=${w}&height=560&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false`;
+    p.innerHTML=`<iframe loading="lazy" title="Latest Facebook posts" src="${src}" style="max-width:${w}px;height:560px" allow="encrypted-media; clipboard-write; web-share"></iframe>`;
+  }
+};
+function showSocial(k){
+  $$('.s-tab').forEach(t=>{const on=t.dataset.p===k;t.classList.toggle('on',on);t.setAttribute('aria-selected',on)});
+  $$('.s-panel').forEach(p=>p.classList.toggle('on',p.dataset.p===k));
+  const panel=$(`.s-panel[data-p="${k}"]`);
+  if(!loaded[k]){loaded[k]=1;panel.innerHTML=spinner;requestAnimationFrame(()=>BUILD[k](panel))}
+  const o=$('#sOpen');o.href=SOCIAL[k].url;o.firstChild.textContent=`Open on ${NAMES[k]} `;
+}
+$$('.s-tab').forEach(t=>t.onclick=()=>showSocial(t.dataset.p));
+$('#sOpen').href=SOCIAL.youtube.url;
+// load the first feed only when the section gets close, so it never slows the first page load
+new IntersectionObserver((es,ob)=>{if(es[0].isIntersecting){showSocial($('.s-tab.on').dataset.p);ob.disconnect()}},{rootMargin:'400px'}).observe($('#social'));
+</script>
+</body>
+</html>

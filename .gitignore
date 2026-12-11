@@ -1,0 +1,15 @@
+# Full-size originals from Drive (some carry watermarks). Keep them local, never publish.
+source-photos/
+
+# Secrets and local tooling
+.env
+.env.*
+!.env.example
+.vercel/
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Export packages
+*.zip
