@@ -1,4 +1,4 @@
-/* Shared behaviour for the inner pages (/book/ and /chasingthedream/). */
+/* Shared behaviour for the inner pages (book, movie, coaching, academies, contact). */
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 $('#yr').textContent=new Date().getFullYear();
@@ -46,3 +46,27 @@ $$('form[data-list]').forEach(f=>f.addEventListener('submit',async e=>{
   }catch(err){note.textContent=err.message&&!/fetch|JSON/i.test(err.message)?err.message:'Something went wrong. Please try again.'}
   finally{btn.disabled=false;btn.style.opacity=''}
 }));
+
+/* contact forms (contact page, academy proposals): post to /api/contact */
+const qTopic=new URLSearchParams(location.search).get('topic');
+if(qTopic){const r=document.querySelector('.topics input[name="topic"][value="'+qTopic.replace(/[^a-z]/g,'')+'"]');if(r)r.checked=true}
+$$('form[data-contact]').forEach(f=>{
+  const defaults=[...f.querySelectorAll('input[type=radio]:checked')];
+  f.addEventListener('submit',async e=>{
+    e.preventDefault();const note=f.querySelector('.formnote'),btn=f.querySelector('button[type=submit]');
+    if(btn.disabled)return;
+    const missing=[...f.querySelectorAll('[required]')].find(el=>!el.value.trim());
+    if(missing){const l=f.querySelector('label[for="'+missing.id+'"]');note.textContent='Please fill in '+(l?l.firstChild.textContent.trim().toLowerCase():'every field')+'.';missing.focus();return}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(f.email.value.trim())){note.textContent='Please enter a valid email address.';f.email.focus();return}
+    btn.disabled=true;btn.style.opacity=.6;note.textContent='Sending…';
+    try{
+      const r=await fetch(f.dataset.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+      const d=await r.json().catch(()=>({}));
+      if(!r.ok)throw new Error(d.error||'');
+      const topic=f.querySelector('input[name="topic"]:checked');
+      f.reset();if(topic)topic.checked=true;else defaults.forEach(x=>x.checked=true);
+      note.textContent="Thanks, your message is on its way. I'll reply to the email you gave.";
+    }catch(err){note.textContent=err.message&&!/fetch|JSON/i.test(err.message)?err.message:'Something went wrong. Please try again.'}
+    finally{btn.disabled=false;btn.style.opacity=''}
+  });
+});

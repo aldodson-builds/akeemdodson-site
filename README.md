@@ -1,6 +1,8 @@
 # akeemdodson.com
 
-A static site (`index.html` and `images/`) plus one Vercel serverless function (`api/subscribe.js`) for two signup lists: the book waitlist and the *Chasing the Dream* movie updates. There is no build step and no dependencies.
+A static site plus two Vercel serverless functions: `api/subscribe.js` for two signup lists (the book waitlist and the *Chasing the Dream* movie updates) and `api/contact.js` for the contact form. There is no build step and no dependencies.
+
+Pages: the homepage (`index.html`), `book/`, `chasingthedream/`, `coaching/`, `academies/` and `contact/`. The inner pages share `css/pages.css` and `js/pages.js`. Old WordPress addresses redirect to the new pages through `vercel.json`.
 
 ## Deploy (GitHub + Vercel)
 
@@ -27,9 +29,13 @@ Both forms post `{ email, list }` to `/api/subscribe`, where `list` is `book` (T
 3. Optionally emails `NOTIFY_EMAIL` that someone joined, naming the list.
 
 If someone joins a list they're already on, they see "already on the list" and get no second email. A hidden honeypot field filters out most bots.
-Coaching bookings stay on Calendly and aren't part of either list.
+Coaching bookings stay on Calendly and aren't part of either list. Each session has its own Calendly link on the coaching page and the homepage.
+
+## How the contact form works
+
+The contact page and the academy proposal form post to `/api/contact`, which emails the message to `CONTACT_TO` (or `NOTIFY_EMAIL` if that's empty) with Reply-To set to the sender, so you can answer straight from your inbox. Your own email address never appears on the site. The same honeypot field filters out most bots.
 
 ## Local preview
 
-- The static pages work with any local server, but a static server can't run `/api/subscribe`, so the form shows an error there.
-- To test the form end to end, run `vercel dev` with your keys in `.env.local`.
+- The static pages work with any local server, but a static server can't run `/api/subscribe`, so the forms show an error there.
+- To test the forms end to end, run `vercel dev` with your keys in `.env.local`.

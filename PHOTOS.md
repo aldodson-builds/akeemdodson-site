@@ -23,6 +23,11 @@ Web-ready, cropped and compressed copies are in `images/hero`, `images/about`, `
 | media/back-drive, pull-shot, high-fives, slog-sweep, player-of-match, leap, pull-orlando | matching originals | "On the field" gallery |
 | media/out-to-bat-la-lashings.jpg | out-to-bat_LAlashings (square crop) | "On the field" gallery |
 | media/fist-bump-la-lashings.jpg | at-the-crease_LAlashings (16:9, framed for the letterbox bars) | Movie section teaser frame (placeholder until the real teaser) |
+| media/keeper-drill-ny-titans.jpg | wk-catch-at-stump NY Titans (cropped, used with the photographer's permission, credited) | Coaching page hero |
+| media/sweep-ny-titans.jpg | sweep-shot NY Titans (cropped, used with the photographer's permission, credited) | Coaching page, The Technical Lab |
+| about/speaking-seminar.jpg | candid-portrait-speaking ICC seminar (4:5 crop) | Academies page, "Why Akeem?" |
+
+**Also used on the inner pages:** about-athlete (book page), about-ceo (movie page director note, contact page), love-cricket-2003 and fist-bump (movie page), coaching-usa-u19 (academies page hero), player-of-match-usa-v-jersey (coaching page, The Athlete Roadmap).
 
 ## Not used, and why
 
@@ -30,13 +35,12 @@ Web-ready, cropped and compressed copies are in `images/hero`, `images/about`, `
 |---|---|
 | square-cut (Sharjah 2013) | Instagram story screenshot: Getty watermark, stickers and tags baked in. Needs a licensed copy from Getty. |
 | recordbreaker ICC post | Screenshot of the post. The clean photo is used instead, and the record is in the timeline text. |
-| sweep-shot NY Titans, wk-catch-at-stump | Photographer's watermark and match graphics baked in (Syed Salman / Sal Stock Photos). Ask the photographer for clean files and credit them. |
 | walking-off-field 2012 | Photographer's watermark and a heavy filter. |
 | group-shot Barbados Tridents | Team logos and hashtag overlay; you're small in the frame. |
 | at-the-toss | Your face is turned away. |
 | raised-bat-celebration | 365 px wide: too small. |
 | taking-the-field | Enlarged from a thumbnail: blurry. |
 | out-for-toss | Replaced in About by the sharper LA Lashings head shot. Kept as a spare. |
-| candid-portrait, candid-portrait-speaking | Good photos, kept as spares. Swap one in for about-ceo.jpg if you prefer it. |
+| candid-portrait | Good photo, kept as a spare. (candid-portrait-speaking is now on the academies page.) |
 
 Photo rights: being in a photo doesn't give you the rights to use it. Photos credited to the ICC or to individual photographers may need permission or a credit line before publishing.

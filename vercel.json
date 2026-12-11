@@ -1,6 +1,24 @@
 {
   "redirects": [
-    { "source": "/documentary-partners", "destination": "/chasingthedream/#support", "permanent": true },
-    { "source": "/documentary-partners/", "destination": "/chasingthedream/#support", "permanent": true }
+    {"source": "/documentary-partners", "destination": "/chasingthedream/#support", "permanent": true},
+    {"source": "/documentary-partners/", "destination": "/chasingthedream/#support", "permanent": true},
+    {"source": "/coaching-mentorship", "destination": "/coaching/", "permanent": true},
+    {"source": "/coaching-mentorship/", "destination": "/coaching/", "permanent": true},
+    {"source": "/train-with-akeem", "destination": "/coaching/", "permanent": true},
+    {"source": "/train-with-akeem/", "destination": "/coaching/", "permanent": true},
+    {"source": "/work-with-me", "destination": "/coaching/", "permanent": true},
+    {"source": "/work-with-me/", "destination": "/coaching/", "permanent": true},
+    {"source": "/2025/12/11/cricket-coaching", "destination": "/coaching/", "permanent": true},
+    {"source": "/2025/12/11/cricket-coaching/", "destination": "/coaching/", "permanent": true},
+    {"source": "/high-performance-consulting-team-development", "destination": "/academies/", "permanent": true},
+    {"source": "/high-performance-consulting-team-development/", "destination": "/academies/", "permanent": true},
+    {"source": "/about", "destination": "/#about", "permanent": true},
+    {"source": "/about/", "destination": "/#about", "permanent": true},
+    {"source": "/starter-kit", "destination": "/#kit", "permanent": true},
+    {"source": "/starter-kit/", "destination": "/#kit", "permanent": true},
+    {"source": "/media", "destination": "/#moments", "permanent": true},
+    {"source": "/media/", "destination": "/#moments", "permanent": true},
+    {"source": "/2025/01/14/hello-world", "destination": "/", "permanent": true},
+    {"source": "/2025/01/14/hello-world/", "destination": "/", "permanent": true}
   ]
 }
