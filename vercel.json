@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/documentary-partners", "destination": "/chasingthedream/#support", "permanent": true },
+    { "source": "/documentary-partners/", "destination": "/chasingthedream/#support", "permanent": true }
+  ]
+}
