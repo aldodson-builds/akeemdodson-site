@@ -651,6 +651,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
       </form>
       <p class="formnote"></p>
       <div class="perks"><span>Free Starter Kit</span><span>Early access</span><span>20% off launch price</span></div>
+      <a class="partner" href="book/">Read more about the book <span class="arr">→</span></a>
     </div>
   </div>
 </section>
@@ -670,9 +671,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;
       </form>
       <p class="formnote"></p>
       <div class="perks"><span>Teaser first</span><span>Behind the scenes</span><span>Screening news</span></div>
-      <!-- PLACEHOLDER: set href to the new sponsorship packet link when it's ready (while it's "#", clicking shows "coming soon") -->
-      <a class="partner" id="partnerLink" href="#" target="_blank" rel="noopener">Partner with the film <span class="arr">→</span></a>
-      <span class="partner-note" aria-live="polite"></span>
+      <div style="display:flex;gap:26px;flex-wrap:wrap">
+        <a class="partner" href="chasingthedream/">Explore the film <span class="arr">→</span></a>
+        <!-- Goes to the support section of the movie page; the sponsorship packet link lives there -->
+        <a class="partner" href="chasingthedream/#support">Partner with the film <span class="arr">→</span></a>
+      </div>
     </div>
     <div class="rv">
       <div class="screen">
@@ -861,10 +864,6 @@ $$('.ch button').forEach(b=>b.onclick=()=>{
 $('.ch').classList.add('open');
 
 /* waitlist */
-$('#partnerLink').addEventListener('click',e=>{
-  if(e.currentTarget.getAttribute('href')!=='#')return;
-  e.preventDefault();e.currentTarget.nextElementSibling.textContent='The new partnership packet is on its way. Join the squad above to hear when it drops.';
-});
 const SIGNUP_MSG={
   book:{ok:"You're on the list. Check your inbox for the free Starter Kit.",already:"You're already on the list. We'll be in touch."},
   movie:{ok:"You're in the squad. Check your inbox.",already:"You're already in the squad. Updates are on the way."}
