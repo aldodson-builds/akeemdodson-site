@@ -1,6 +1,6 @@
 # akeemdodson.com
 
-A static site plus two Vercel serverless functions: `api/subscribe.js` for two signup lists (the book waitlist and the *Chasing the Dream* movie updates) and `api/contact.js` for the contact form. There is no build step and no dependencies.
+A static site plus three Vercel serverless functions: `api/subscribe.js` for two signup lists (the book waitlist and the *Chasing the Dream* movie updates), `api/unsubscribe.js` for the unsubscribe link in those emails, and `api/contact.js` for the contact form. There is no build step and no dependencies.
 
 Pages: the homepage (`index.html`), `book/`, `chasingthedream/`, `coaching/`, `academies/` and `contact/`. The inner pages share `css/pages.css` and `js/pages.js`. Old WordPress addresses redirect to the new pages through `vercel.json`.
 
@@ -34,6 +34,24 @@ Coaching bookings stay on Calendly and aren't part of either list. Each session 
 ## How the contact form works
 
 The contact page and the academy proposal form post to `/api/contact`, which emails the message to `CONTACT_TO` (or `NOTIFY_EMAIL` if that's empty) with Reply-To set to the sender, so you can answer straight from your inbox. Your own email address never appears on the site. The same honeypot field filters out most bots.
+
+## Unsubscribing
+
+Every welcome email has an unsubscribe link in its footer, plus the one-click unsubscribe button Gmail and Apple Mail show next to the sender. Both go to `/api/unsubscribe`, which marks the Resend contact as unsubscribed, so it gets no more emails from either list. Signing up again switches it back on. The link is signed, so nobody can unsubscribe someone else's address.
+
+Set `MAILING_ADDRESS` before launch: US law (CAN-SPAM) requires a postal address in marketing emails. A PO box or virtual mailbox is fine, and it appears only in emails, never on the site.
+
+## Visitor stats
+
+The pages load Vercel Web Analytics (cookie-free). Turn it on in Vercel under Project > Analytics, and stats start with the next deploy.
+
+## Instagram grid
+
+The Instagram tab shows a "Follow" card until it has a feed. Create a free feed at behold.so, connect the Instagram account, and paste the feed ID into `instagram.beholdFeedId` near the bottom of `index.html` (search for `beholdFeedId`).
+
+## Search engines
+
+`robots.txt` and `sitemap.xml` point Google at the live pages on akeemdodson.com, and every page has a canonical tag naming its akeemdodson.com address. After launch, add the site to Google Search Console and submit `https://akeemdodson.com/sitemap.xml`.
 
 ## Local preview
 
