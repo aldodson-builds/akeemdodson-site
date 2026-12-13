@@ -16,7 +16,7 @@ const TOPICS = {
   other: 'Something else',
 };
 const INTERESTS = {
-  masterclass: 'USA Method Masterclass',
+  masterclass: 'Progressive Training Masterclass',
   retainer: 'High-Performance Retainer',
   curriculum: 'Curriculum Design',
   workshop: 'Workshop',
